@@ -1,0 +1,21 @@
+{
+    "name": "aws-comprehend-redact",
+    "version": "1.0.0",
+    "description": "Redact PII from prompts with AWS Comprehend before sending them to an LLM",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "tsc && node ./dist/index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@arakoodev/edgechains.js": "^0.1.23",
+        "@aws-sdk/client-comprehend": "^3.600.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.14.1",
+        "typescript": "^5.4.5"
+    }
+}
