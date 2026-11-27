@@ -1,8 +1,9 @@
+import { describe, test, expect, vi } from "vitest";
 import { AwsComprehend } from "../lib/aws-comprehend/comprehend";
 
 function fakeClient(entities: any[]) {
   return {
-    send: jest.fn().mockResolvedValue({ Entities: entities }),
+    send: vi.fn().mockResolvedValue({ Entities: entities }),
   };
 }
 
